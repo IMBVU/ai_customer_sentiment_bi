@@ -1,0 +1,22 @@
+department_name,class_name,reviews,avg_rating,recommend_rate,positive_feedback
+Bottoms,Casual bottoms,2,4.5,100.0,0
+Bottoms,Jeans,1147,4.36,88.1,2018
+Bottoms,Pants,1388,4.27,83.3,3327
+Bottoms,Shorts,317,4.26,83.9,531
+Bottoms,Skirts,945,4.25,84.6,2167
+Dresses,Dresses,6319,4.15,80.8,19510
+Intimate,Chemises,1,4.0,100.0,0
+Intimate,Intimates,154,4.28,85.7,120
+Intimate,Layering,146,4.38,88.4,192
+Intimate,Legwear,165,4.28,86.1,210
+Intimate,Lounge,691,4.3,86.0,1604
+Intimate,Sleep,228,4.29,85.5,399
+Intimate,Swim,350,4.2,80.6,750
+Jackets,Jackets,704,4.3,84.5,1990
+Jackets,Outerwear,328,4.2,81.7,926
+Tops,Blouses,3097,4.15,81.0,8440
+Tops,Fine gauge,1100,4.26,83.7,2215
+Tops,Knits,4843,4.16,81.8,11598
+Tops,Sweaters,1428,4.18,80.0,3154
+Trend,Trend,119,3.82,73.9,401
+,,14,5.0,100.0,7

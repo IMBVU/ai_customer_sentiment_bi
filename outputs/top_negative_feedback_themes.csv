@@ -1,0 +1,94 @@
+department_name,class_name,feedback_theme,negative_review_count
+Dresses,Dresses,Fit/Sizing,324
+Tops,Knits,Fit/Sizing,192
+Dresses,Dresses,Quality/Fabric,187
+Tops,Blouses,Fit/Sizing,163
+Tops,Knits,Quality/Fabric,156
+Dresses,Dresses,Color/Style,134
+Tops,Knits,Color/Style,111
+Tops,Blouses,Quality/Fabric,95
+Bottoms,Pants,Fit/Sizing,65
+Tops,Blouses,Color/Style,59
+Tops,Sweaters,Color/Style,53
+Bottoms,Skirts,Fit/Sizing,48
+Tops,Sweaters,Fit/Sizing,46
+Tops,Sweaters,Quality/Fabric,42
+Tops,Fine gauge,Fit/Sizing,42
+Bottoms,Jeans,Fit/Sizing,41
+Tops,Knits,General Feedback,34
+Jackets,Jackets,Fit/Sizing,31
+Tops,Fine gauge,Quality/Fabric,30
+Dresses,Dresses,General Feedback,30
+Bottoms,Pants,Quality/Fabric,28
+Tops,Fine gauge,Color/Style,25
+Bottoms,Jeans,Quality/Fabric,24
+Intimate,Swim,Fit/Sizing,23
+Jackets,Jackets,Quality/Fabric,22
+Tops,Blouses,General Feedback,22
+Intimate,Lounge,Quality/Fabric,18
+Bottoms,Pants,Color/Style,18
+Bottoms,Skirts,Quality/Fabric,16
+Intimate,Lounge,Fit/Sizing,16
+Bottoms,Skirts,Color/Style,16
+Jackets,Outerwear,Fit/Sizing,15
+Jackets,Outerwear,Quality/Fabric,13
+Bottoms,Jeans,Color/Style,13
+Jackets,Jackets,Color/Style,11
+Tops,Sweaters,General Feedback,10
+Trend,Trend,Fit/Sizing,10
+Intimate,Sleep,Quality/Fabric,9
+Intimate,Sleep,Fit/Sizing,9
+Trend,Trend,Quality/Fabric,9
+Bottoms,Shorts,Color/Style,9
+Intimate,Swim,Color/Style,8
+Bottoms,Pants,Comfort,8
+Dresses,Dresses,Comfort,8
+Intimate,Intimates,Fit/Sizing,7
+Bottoms,Shorts,Fit/Sizing,7
+Tops,Knits,Comfort,7
+Bottoms,Shorts,Quality/Fabric,7
+Intimate,Lounge,General Feedback,7
+Dresses,Dresses,Value/Price,6
+Tops,Knits,Value/Price,6
+Intimate,Legwear,Fit/Sizing,6
+Jackets,Outerwear,Color/Style,6
+Intimate,Layering,Fit/Sizing,5
+Jackets,Jackets,General Feedback,5
+Tops,Blouses,Comfort,5
+Tops,Blouses,Value/Price,4
+Intimate,Intimates,General Feedback,4
+Intimate,Sleep,Color/Style,4
+Bottoms,Pants,General Feedback,4
+Tops,Fine gauge,Comfort,4
+Intimate,Swim,Quality/Fabric,4
+Intimate,Lounge,Color/Style,4
+Intimate,Legwear,Quality/Fabric,4
+Tops,Fine gauge,General Feedback,4
+Intimate,Lounge,Comfort,3
+Bottoms,Jeans,Comfort,3
+Intimate,Sleep,General Feedback,3
+Tops,Sweaters,Comfort,3
+Bottoms,Jeans,General Feedback,3
+Bottoms,Skirts,General Feedback,3
+Intimate,Legwear,General Feedback,3
+Jackets,Jackets,Value/Price,3
+Intimate,Swim,General Feedback,3
+Bottoms,Skirts,Comfort,2
+Jackets,Outerwear,General Feedback,2
+Intimate,Intimates,Quality/Fabric,2
+Bottoms,Shorts,General Feedback,2
+Intimate,Layering,Quality/Fabric,2
+Trend,Trend,Color/Style,2
+Intimate,Intimates,Comfort,2
+Intimate,Layering,General Feedback,2
+Intimate,Legwear,Comfort,1
+Bottoms,Jeans,Value/Price,1
+Trend,Trend,General Feedback,1
+Tops,Sweaters,Value/Price,1
+Jackets,Jackets,Comfort,1
+Intimate,Legwear,Value/Price,1
+Bottoms,Pants,Value/Price,1
+Intimate,Layering,Comfort,1
+Bottoms,Shorts,Comfort,1
+Intimate,Layering,Color/Style,1
+Intimate,Legwear,Color/Style,1
